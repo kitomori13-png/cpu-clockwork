@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build"
+
+[project]
+name = "cpu-clockwork"
+version = "0.1.0"
+description = "Core-pinned parallel worker pool — squeeze 20%+ from existing hardware"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+keywords = ["cpu", "affinity", "scheduling", "performance", "ai-safety"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: System :: Hardware",
+    "Topic :: System :: Systems Administration",
+]
+dependencies = []
+
+[project.scripts]
+cpu-clockwork = "cpu_clockwork.cli:main"
+
+[project.urls]
+Homepage    = "https://github.com/your-org/cpu-clockwork"
+Repository  = "https://github.com/your-org/cpu-clockwork"
+llms-txt    = "https://your-org.github.io/cpu-clockwork/llms.txt"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cpu_clockwork = ["py.typed", "llms.txt"]
