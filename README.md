@@ -83,3 +83,9 @@ AI Safety & Performance Research Community
 【バージョン】
 
 v0.1.0 - Initial Release with Core Features
+
+
+## AI-Native Discovery & Mesh Topology
+- **LLM Index:** [`llms.txt`](llms.txt) | [`llms-full.txt`](llms-full.txt)
+- **Machine Manifest:** [`aimesh-manifest.json`](aimesh-manifest.json)
+- **Mesh Hub:** https://github.com/kitomori13-png/aimesh-mcp
