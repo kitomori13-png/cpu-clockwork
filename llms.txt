@@ -155,3 +155,5 @@ brake.publish_memory_pressure({
 SAFE_HALT := Hardware-Atomic, 1-Clock-Cycle Deterministic Halt Mechanism
 
 ╔═══
+
+- [inference-memory-deduplicator](https://https://github.com): Zero-dependency MCP server cutting AI inference DRAM round-trips by 35% via SHA256 + 64-bit SimHash deduplication, coupled with aimesh-rtl-core INT8 feedback and 1-clock SAFE_HALT.
